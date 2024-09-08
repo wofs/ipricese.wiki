@@ -1,6 +1,6 @@
 # Прочие утилиты
 
-[Главная](Home.md) -> Прочие утилиты
+[Главная](Home) -> Прочие утилиты
 
 ## Конвертирование файлов с LibreOffice
 
@@ -70,4 +70,4 @@ LibreOffice=C:\Program Files\LibreOffice\program\soffice.exe
 ```
 
 
-[^1]:([Принятые сокращения](abbreviations.md))
+[^1]:([Принятые сокращения](abbreviations))
