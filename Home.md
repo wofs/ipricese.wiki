@@ -10,37 +10,37 @@
 
 ### Введение
 
--  [Описание](description.md) 
+-  [Описание](description) 
 
--  [Назначение и условия применения](purpose-and-conditions-of-use.md) 
+-  [Назначение и условия применения](purpose-and-conditions-of-use) 
 
--  [Подготовка к работе](preparing-for-work.md) 
+-  [Подготовка к работе](preparing-for-work) 
 
--  [Порядок проверки работоспособности](procedure-for-checking-functionality.md) 
+-  [Порядок проверки работоспособности](procedure-for-checking-functionality) 
 
--  [Интерфейс](interface.md) 
+-  [Интерфейс](interface 
 
 ### Начало работы
 
--  [Ценообразование](pricing.md) 
--  [Контрагенты и форматы](contractors-and-formats.md) 
+-  [Ценообразование](pricing) 
+-  [Контрагенты и форматы](contractors-and-formats) 
 
 ### Работа с программой
 
--  [Каталог и соответствия](catalog-and-matches.md) 
--  [Прайс-листы](price-lists.md) 
--  [Накладные и заказы](invoices-and-orders.md)
--  [Аналитика](analytics.md)
--  [Обслуживание БД](database-maintenance.md)
+-  [Каталог и соответствия](catalog-and-matches) 
+-  [Прайс-листы](price-lists) 
+-  [Накладные и заказы](invoices-and-orders)
+-  [Аналитика](analytics)
+-  [Обслуживание БД](database-maintenance)
 
 ### Утилиты
 
--  [Мастер загрузки прайс-листа из сети](lan-wizard.md)
--  [Мастер формата](format-wizard.md)  
--  [Помощник поиска аналогов](search-analogs.md) 
--  [Прочие утилиты](over-utils.md) 
+-  [Мастер загрузки прайс-листа из сети](lan-wizard)
+-  [Мастер формата](format-wizard)  
+-  [Помощник поиска аналогов](search-analogs) 
+-  [Прочие утилиты](over-utils) 
 
 ### Дополнительно
 
--  [Параметры командной строки](commandline-args.md) 
+-  [Параметры командной строки](commandline-args) 
 -  [Известные ошибки](https://github.com/wofs/ipricese/issues)
