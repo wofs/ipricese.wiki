@@ -18,7 +18,7 @@
 
 -  [Порядок проверки работоспособности](procedure-for-checking-functionality) 
 
--  [Интерфейс](interface 
+-  [Интерфейс](interface)
 
 ### Начало работы
 
