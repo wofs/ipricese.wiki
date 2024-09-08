@@ -8,10 +8,10 @@
 
 Окно редактирования формулы можно вызвать из главного меню приложения выбрав "Справочники"->"Цены".
 
-![Интерфейс Главное_окно Справочники Цены](https://github.com/user-attachments/assets/ef550f9b-5545-4c11-b58a-58167a7a1da4)
+![Интерфейс Главное_окно Справочники Цены](assets/interface-main-window-prices.png)
 
 
-![Цены Редактор](https://github.com/user-attachments/assets/7ddd57f8-8cc3-4ece-a75e-11140da592d7)
+![Цены Редактор](assets/editor-prices.png)
 
 
 Окно редактора формул состоит из следующих элементов:
