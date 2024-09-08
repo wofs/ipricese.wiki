@@ -4,7 +4,7 @@
 
 ## Главное окно
 
-![Интерфейс Главное_окно](https://github.com/user-attachments/assets/a8982b43-69c7-4267-95f9-f9392025eeb2)
+![Интерфейс Главное_окно](assets/interface-main-window.png)
 
 Условно окно приложения можно разделить на несколько частей:
 
@@ -32,7 +32,7 @@
 
 ### TreeView (Дерево)
 
-![Интерфейс Дерево](https://github.com/user-attachments/assets/e38da718-91a5-481d-adab-f1222e11313b)
+![Интерфейс Дерево](assets/interface-tree.png)
 
 
 **TreeView (Дерево)** - это элемент представления древовидной информации. Глубина вложенности его ветвей ограничена только здравым смыслом.
@@ -49,7 +49,7 @@
 
 ### Пример рабочих экранов программы.
 
-![Пример_форм_iPriceSE](https://github.com/user-attachments/assets/47348416-12d6-4fec-a946-692a961bca13)
+![Пример_форм_iPriceSE](assets/form-examples.png)
 
 
 [^1]:([Принятые сокращения](abbreviations))
